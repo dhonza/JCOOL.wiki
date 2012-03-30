@@ -2,6 +2,7 @@
 
 JCOOL is an open-source Java library for continuous optimization. It implements both numerical and nature-inspired algorithms. We have included a huge set of benchmarking problems and a GUI tool with various visualizations.
 
+Methods and benchmarking problems are described [here](http://neuron.felk.cvut.cz/~drchaj1/jcool/bicikvla_2010dipl.pdf).
 ## Implemented Methods
 _Note: some of the methods from other packages are adapted to our interfaces._
 
