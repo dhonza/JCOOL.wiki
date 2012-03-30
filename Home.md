@@ -42,4 +42,4 @@ _Note: some of the methods from other packages are adapted to our interfaces._
 
 ***
 
-© Jan Drchal, Vladimír Bičík, Martin Hvizdoš, Pavel Kordík, Roman Machytka, Martin Miklánek, Antonín Šulc, FEL ČVUT, 2012
+© Vladimír Bičík, Jan Drchal, Martin Hvizdoš, Pavel Kordík, Roman Machytka, Martin Miklánek, Antonín Šulc, FEL ČVUT, 2012
