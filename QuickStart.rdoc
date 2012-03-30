@@ -10,6 +10,8 @@ At first, you have to compile and install JCOOL. Run this in JCOOL root director
 
 To start with the GUI, unzip **jcool-ui-1.0-SNAPSHOT-distribution.zip** found in jcool/ui/target. Operation system specific scripts to run th GUI can be found in **bin** directory.
 
+The following is a minimal code to run a minimization of a given function:
+
     public static void main(String[] args) {
         //create a new thread
         final ExecutorService es = Executors.newSingleThreadExecutor();
