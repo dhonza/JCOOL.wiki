@@ -42,7 +42,17 @@ _Note: some of the methods from other packages are adapted to our interfaces._
 * Steepest Descent
   * Brent line search w/o derivatives
 
+## GUI
 
+GUI application is distibuted along with the library. You can use it to quickly compare algorithms and visualize their convergence. The following figure show a visualization of DIviding RECTangle method optimizing two dimensional Rosenbrock's function. Note the regular sampling pattern. 
+
+![GUI: main window DIRECT method](http://neuron.felk.cvut.cz/~drchaj1/jcool/jcool_gui.png) 
+
+The sampling by means of Particle Swarm Optimization looks quite different.
+![GUI: main window PSO](http://neuron.felk.cvut.cz/~drchaj1/jcool/jcool_gui_pso.png)
+
+Quasi Newton will be the method of choice for this problem.
+![GUI: main window Quasi Newton](http://neuron.felk.cvut.cz/~drchaj1/jcool/jcool_gui_qn.png)  
 ***
 
 © Vladimír Bičík, Jan Drchal, Martin Hvizdoš, Pavel Kordík, Roman Machytka, Martin Miklánek, Antonín Šulc, FEL ČVUT, 2012
