@@ -4,7 +4,7 @@ JCOOL is an open-source Java library for continuous optimization. It implements 
 
 Quickstart documentation can be found [here](https://github.com/dhonza/JCOOL/wiki/QuickStart).
 
-Methods and benchmarking problems are described in [Vladimír Bičík's Master's Thesis](http://neuron.felk.cvut.cz/~drchaj1/jcool/bicikvla_2010dipl.pdf).
+Methods and benchmarking problems are described in [Vladimír Bičík's Master's Thesis](hhttps://github.com/dhonza/JCOOL/blob/2c6d589b871b01d3a6fd16f8fe24af0f7ce40dd2/bicik-dip.pdf).
 ## Implemented Methods
 _Note: some of the methods from other packages are adapted to our interfaces._
 
